@@ -34,7 +34,7 @@ A chess game developed using Python, Tkinter, and the python-chess library. It f
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/santosh23i/Python-Based-Chess.git
+git clone https://github.com/santosh23i/Python-Based-Chess-Game
 ```
 
 ### 2. Navigate to the Project Directory
